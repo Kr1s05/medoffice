@@ -1,0 +1,88 @@
+add_library(
+    libmedoffice
+    STATIC
+    libmedoffice/details/MedicalRecordDocument.h
+    libmedoffice/details/MedicalRecordDocument.cpp
+    libmedoffice/details/RecordId.h
+    libmedoffice/details/SearchText.h
+    libmedoffice/details/Sql.h
+    libmedoffice/details/Tsv.h
+    libmedoffice/details/Tsv.cpp
+    libmedoffice/domain/Person.h
+    libmedoffice/domain/Person.cpp
+    libmedoffice/domain/Catalog.h
+    libmedoffice/domain/Appointment.h
+    libmedoffice/domain/Appointment.cpp
+    libmedoffice/domain/doctor/Doctor.h
+    libmedoffice/domain/doctor/Doctor.cpp
+    libmedoffice/domain/doctor/TimeInterval.h
+    libmedoffice/domain/doctor/TimeInterval.cpp
+    libmedoffice/domain/doctor/WorkingHours.h
+    libmedoffice/domain/doctor/WorkingHours.cpp
+    libmedoffice/domain/doctor/SpecialtyCatalog.h
+    libmedoffice/domain/doctor/SpecialtyCatalog.cpp
+    libmedoffice/domain/doctor/Specialty.h
+    libmedoffice/domain/doctor/Specialty.cpp
+    libmedoffice/domain/patient/Patient.h
+    libmedoffice/domain/patient/Patient.cpp
+    libmedoffice/domain/patient/Egn.h
+    libmedoffice/domain/patient/Egn.cpp
+    libmedoffice/domain/patient/Condition.h
+    libmedoffice/domain/patient/Condition.cpp
+    libmedoffice/domain/patient/Allergy.h
+    libmedoffice/domain/patient/Allergy.cpp
+    libmedoffice/domain/patient/Sex.h
+    libmedoffice/domain/examination/Medication.h
+    libmedoffice/domain/examination/Medication.cpp
+    libmedoffice/domain/examination/Prescription.h
+    libmedoffice/domain/examination/Prescription.cpp
+    libmedoffice/domain/examination/IcdCatalog.h
+    libmedoffice/domain/examination/IcdCatalog.cpp
+    libmedoffice/domain/examination/Diagnosis.h
+    libmedoffice/domain/examination/Diagnosis.cpp
+    libmedoffice/domain/examination/MedicalExamination.h
+    libmedoffice/domain/examination/MedicalExamination.cpp
+    libmedoffice/scheduling/AppointmentsScheduler.h
+    libmedoffice/scheduling/AppointmentsScheduler.cpp
+    libmedoffice/persistence/ThreadDbConnection.h
+    libmedoffice/persistence/ThreadDbConnection.cpp
+    libmedoffice/persistence/DatabaseSchema.h
+    libmedoffice/persistence/DatabaseSchema.cpp
+    libmedoffice/persistence/PatientRepository.h
+    libmedoffice/persistence/PatientRepository.cpp
+    libmedoffice/persistence/DoctorRepository.h
+    libmedoffice/persistence/DoctorRepository.cpp
+    libmedoffice/persistence/AppointmentRepository.h
+    libmedoffice/persistence/AppointmentRepository.cpp
+    libmedoffice/persistence/ExaminationRepository.h
+    libmedoffice/persistence/ExaminationRepository.cpp
+    libmedoffice/persistence/SqlIcdCatalog.h
+    libmedoffice/persistence/SqlIcdCatalog.cpp
+    libmedoffice/persistence/SqlSpecialtyCatalog.h
+    libmedoffice/persistence/SqlSpecialtyCatalog.cpp
+    libmedoffice/tasks/ProgressReporter.h
+    libmedoffice/tasks/BackgroundTask.h
+    libmedoffice/tasks/TaskWorker.h
+    libmedoffice/tasks/TaskWorker.cpp
+    libmedoffice/tasks/TaskManager.h
+    libmedoffice/tasks/TaskManager.cpp
+    libmedoffice/tasks/IcdImportTask.h
+    libmedoffice/tasks/IcdImportTask.cpp
+    libmedoffice/tasks/SpecialtyImportTask.h
+    libmedoffice/tasks/SpecialtyImportTask.cpp
+    libmedoffice/tasks/MedicalRecordPdfTask.h
+    libmedoffice/tasks/MedicalRecordPdfTask.cpp
+    libmedoffice/exceptions/MedicalOfficeException.h
+    libmedoffice/exceptions/ValidationException.h
+    libmedoffice/exceptions/SchedulingException.h
+    libmedoffice/exceptions/DoctorDoubleBookingException.h
+    libmedoffice/exceptions/ReadOnlyRecordException.h
+    libmedoffice/exceptions/PersistenceException.h
+    libmedoffice/exceptions/TaskException.h
+)
+target_include_directories(libmedoffice PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(libmedoffice PUBLIC Qt6::Core Qt6::Sql)
+# Gui/PrintSupport for the PDF export, private since no public header needs them
+target_link_libraries(libmedoffice PRIVATE Qt6::Gui Qt6::PrintSupport)
+set_target_properties(libmedoffice PROPERTIES OUTPUT_NAME medoffice)
+target_compile_options(libmedoffice PRIVATE -Wall -Wextra -Wpedantic)

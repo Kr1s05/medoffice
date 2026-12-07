@@ -1,0 +1,177 @@
+CL006 - Код на специалност										
+Entity					Meta Data				System Data	
+Key	Description BG	Description EN	Display value BG	Display value EN	Role in Healthcare	NHIF Code	NHIF Name	Clinical Speciality	Since	Valid Until
+1001	Акушерство и гинекология	Obstetrics and gynaecology	Акушерство и гинекология	Obstetrics and gynaecology	Лекари	01	Акушерство и гинекология	clinical	v1.0.0	
+1002	Ангиология	Angiology	Ангиология	Angiology	Лекари	73	Ангиология	clinical	v1.0.0	
+1003	Анестезиология и интензивно лечение	Anaesthesiology and intensive care	Анестезиология и интензивно лечение	Anaesthesiology and intensive care	Лекари	26	Анестезиология и интензивно лечение	clinical	v1.0.0	
+1004	Вътрешни болести	Internal diseases	Вътрешни болести	Internal diseases	Лекари	06	Вътрешни болести	clinical	v1.0.0	
+						00	Общопрактикуващ лекар*	clinical	v1.0.0	
+1005	Гастроентерология	Gastroenterology	Гастроентерология	Gastroenterology	Лекари	03	Гастроентерология	clinical	v1.0.0	
+1006	Гериатрична медицина	Geriatric medicine	Гериатрична медицина	Geriatric medicine	Лекари	---	---	clinical	v1.0.0	
+1007	Гръдна хирургия	Thoracic surgery	Гръдна хирургия	Thoracic surgery	Лекари	27	Гръдна хирургия	clinical	v1.0.0	
+1008	Детска гастроентерология	Paediatric gastroenterology	Детска гастроентерология	Paediatric gastroenterology	Лекари	52	Детска гастроентерология	clinical	v1.0.0	
+1009	Детска ендокринология и болести на обмяната	Paediatric endocrinology and metabolic diseases	Детска ендокринология и болести на обмяната	Paediatric endocrinology and metabolic diseases	Лекари	34	Детска ендокринология и болести на обмяната	clinical	v1.0.0	
+1010	Детска кардиология	Paediatric cardiology	Детска кардиология	Paediatric cardiology	Лекари	35	Детска кардиология	clinical	v1.0.0	
+1011	Детска клинична хематология и онкология	Paediatric clinical haematology and oncology	Детска клинична хематология и онкология	Paediatric clinical haematology and oncology	Лекари	51	Детска клинична хематология и онкология	clinical	v1.0.0	
+1012	Детска неврология	Paediatric neurology	Детска неврология	Paediatric neurology	Лекари	54	Детска неврология	clinical	v1.0.0	
+1013	Детска нефрология и хемодиализа	Paediatric nephrology and haemodyalisis	Детска нефрология и хемодиализа	Paediatric nephrology and haemodyalisis	Лекари	53	Детска нефрология и хемодиализа	clinical	v1.0.0	
+1014	Детска пневмология и фтизиатрия	Paediatric pneumology and phthysiatry 	Детска пневмология и фтизиатрия	Paediatric pneumology and phthysiatry 	Лекари	36	Детска пневмология и фтизиатрия	clinical	v1.0.0	
+1015	Детска психиатрия	Child psychiatry	Детска психиатрия	Child psychiatry	Лекари	38	Детска психиатрия	clinical	v1.0.0	
+1016	Детска ревматология	Paediatric reumatology	Детска ревматология	Paediatric reumatology	Лекари	39	Детска ревматология	clinical	v1.0.0	
+1017	Детска хирургия	Paediatric surgery	Детска хирургия	Paediatric surgery	Лекари	50	Детска хирургия	clinical	v1.0.0	
+1018	Ендокринология и болести на обмяната	Endocrinology and metabolic diseases	Ендокринология и болести на обмяната	Endocrinology and metabolic diseases	Лекари	05	Ендокринология и болести на обмяната	clinical	v1.0.0	
+1019	Инфекциозни болести	Infectious diseases	Инфекциозни болести	Infectious diseases	Лекари	07	Инфекциозни болести	clinical	v1.0.0	
+1020	Кардиология	Cardiology	Кардиология	Cardiology	Лекари	08	Кардиология	clinical	v1.0.0	
+1021	Кардиохирургия	Cardiosurgery	Кардиохирургия	Cardiosurgery	Лекари	32	Кардиохирургия	clinical	v1.0.0	
+1022	Клинична алергология	Clinical allergology	Клинична алергология	Clinical allergology	Лекари	02	Клинична алергология	clinical	v1.0.0	
+1023	Клинична вирусология	Clinical virology	Клинична вирусология	Clinical virology	Лекари	44	Вирусология	clinical	v1.0.0	
+1024	Клинична имунология	Clinical immunology	Клинична имунология	Clinical immunology	Лекари	45	Клинична имунология	clinical	v1.0.0	
+1025	Клинична лаборатория	Clinical laboratory	Клинична лаборатория	Clinical laboratory	Лекари	09	Клинична лаборатория	clinical	v1.0.0	
+1026	Клинична микробиология	Clinical microbiology	Клинична микробиология	Clinical microbiology	Лекари	41	Микробиология	clinical	v1.0.0	
+1027	Клинична токсикология	Clinical toxicology	Клинична токсикология	Clinical toxicology	Лекари	37	Клинична токсикология	clinical	v1.0.0	
+1028	Клинична фармакология и терапия	Clinical pharmacology and therapy	Клинична фармакология и терапия	Clinical pharmacology and therapy	Лекари	---	---	clinical	v1.0.0	
+1029	Клинична хематология	Clinical haematology	Клинична хематология	Clinical haematology	Лекари	24	Клинична хематология	clinical	v1.0.0	
+1030	Кожни и венерически болести	Dermatology and venereology	Кожни и венерически болести	Dermatology and venereology	Лекари	04	Кожни и венерически болести	clinical	v1.0.0	
+1031	Лицево-челюстна хирургия	Maxillo-facial surgery	Лицево-челюстна хирургия	Maxillo-facial surgery	Лекари	55	Лицево-челюстна хирургия	clinical	v1.0.0	
+1032	Лъчелечение	Radiotherapy	Лъчелечение	Radiotherapy	Лекари	69	Лъчелечение	clinical	v1.0.0	
+1033	Медицинска генетика	Medical genetics	Медицинска генетика	Medical genetics	Лекари	59	Медицинска генетика	clinical	v1.0.0	
+1034	Медицинска онкология	Medical oncology	Медицинска онкология	Medical oncology	Лекари	12	Медицинска онкология	clinical	v1.0.0	
+1035	Медицинска паразитология	Medical parasitology	Медицинска паразитология	Medical parasitology	Лекари	16	Медицинска паразитология	clinical	v1.0.0	
+1036	Неврохирургия	Neurosurgery	Неврохирургия	Neurosurgery	Лекари	29	Неврохирургия	clinical	v1.0.0	
+1037	Неонатология	Neonatology	Неонатология	Neonatology	Лекари	56	Неонатология	clinical	v1.0.0	
+1038	Нервни болести	Neurology 	Нервни болести	Neurology 	Лекари	10	Нервни болести	clinical	v1.0.0	
+1039	Нефрология	Nephrology	Нефрология	Nephrology	Лекари	11	Нефрология	clinical	v1.0.0	
+1040	Нуклеарна медицина	Nuclear medicine	Нуклеарна медицина	Nuclear medicine	Лекари	48	Нуклеарна медицина	clinical	v1.0.0	
+1041	Образна диагностика	Image diagnostics	Образна диагностика	Image diagnostics	Лекари	21	Образна диагностика	clinical	v1.0.0	
+1042	Обща и клинична патология	General and clinical pathology	Обща и клинична патология	General and clinical pathology	Лекари	43	Обща и клинична патология	clinical	v1.0.0	
+1043	Обща медицина	General medicine	Обща медицина	General medicine	Лекари	00	Общопрактикуващ лекар	clinical	v1.0.0	
+1044	Ортопедия и травматология	Orthopaedics and traumatology	Ортопедия и травматология	Orthopaedics and traumatology	Лекари	13	Ортопедия и травматология	clinical	v1.0.0	
+1045	Очни болести	Ophthalmology	Очни болести	Ophthalmology	Лекари	15	Очни болести	clinical	v1.0.0	
+1046	Педиатрия	Paediatrics	Педиатрия	Paediatrics	Лекари	17	Педиатрия	clinical	v1.0.0	
+						00	Общопрактикуващ лекар*	clinical	v1.0.0	
+1047	Пластично-възстановителна и естетична хирургия	Plastic-reconstructive and aesthetic surgery	Пластично-възстановителна и естетична хирургия	Plastic-reconstructive and aesthetic surgery	Лекари	57	Пластично-възстановителна и естетична хирургия	clinical	v1.0.0	
+1048	Пневмология и фтизиатрия	Pneumology and phthisiatry	Пневмология и фтизиатрия	Pneumology and phthisiatry	Лекари	19	Пневмология и фтизиатрия	clinical	v1.0.0	
+1049	Професионални болести	Professional diseases	Професионални болести	Professional diseases	Лекари	74	Професионални болести	clinical	v1.0.0	
+1050	Психиатрия	Psychiatry	Психиатрия	Psychiatry	Лекари	18	Психиатрия	clinical	v1.0.0	
+1051	Ревматология	Rheumatology	Ревматология	Rheumatology	Лекари	20	Ревматология	clinical	v1.0.0	
+1052	Спешна медицина	Emergency medicine	Спешна медицина	Emergency medicine	Лекари	00	Общопрактикуващ лекар	clinical	v1.0.0	
+1053	Спортна медицина	Sports medicine	Спортна медицина	Sports medicine	Лекари	---	---	clinical	v1.0.0	
+1054	Съдебна медицина и деонтология	Forensic medicine and deontology	Съдебна медицина и деонтология	Forensic medicine and deontology	Лекари	---	---	clinical	v1.0.0	
+1055	Съдебна психиатрия	Forensic psychiatry	Съдебна психиатрия	Forensic psychiatry	Лекари	---	---	clinical	v1.0.0	
+1056	Съдова хирургия	Vascular surgery	Съдова хирургия	Vascular surgery	Лекари	31	Съдова хирургия	clinical	v1.0.0	
+1057	Трансфузионна хематология	Transfusion haematology	Трансфузионна хематология	Transfusion haematology	Лекари	40	Трансфузионна хематология	clinical	v1.0.0	
+1058	Урология	Urology	Урология	Urology	Лекари	22	Урология	clinical	v1.0.0	
+1059	Ушно-носно-гърлени болести	Otorhinolaryngology	Ушно-носно-гърлени болести	Otorhinolaryngology	Лекари	14	Ушно-носно-гърлени болести	clinical	v1.0.0	
+1060	Физикална и рехабилитационна медицина	Physical and rehabilitation medicine	Физикална и рехабилитационна медицина	Physical and rehabilitation medicine	Лекари	23	Физикална и рехабилитационна медицина	clinical	v1.0.0	
+1061	Хирургия	Surgery	Хирургия	Surgery	Лекари	25	Хирургия	clinical	v1.0.0	
+1062	Медицинска биохимия	Biochemistry	Медицинска биохимия	Biochemistry	Лекари	---	---	non-clinical	v1.0.0	
+1063	Епидемиология на инфекциозните болести	Epidemiology of infectious diseases	Епидемиология на инфекциозните болести	Epidemiology of infectious diseases	Лекари	---	---	non-clinical	v1.0.0	
+1064	Икономика на здравеопазването	Healthcare economics	Икономика на здравеопазването	Healthcare economics	Лекари	---	---	non-clinical	v1.0.0	
+1065	Комунална хигиена	Community hygiene	Комунална хигиена	Community hygiene	Лекари	---	---	non-clinical	v1.0.0	
+1066	Медицина на бедствените ситуации	Disaster (accident) medicine	Медицина на бедствените ситуации	Disaster (accident) medicine	Лекари	---	---	non-clinical	v1.0.0	
+1067	Обща хигиена	General hygiene	Обща хигиена	General hygiene	Лекари	---	---	non-clinical	v1.0.0	
+1068	Патофизиология	Pathophysiology	Патофизиология	Pathophysiology	Лекари	---	---	non-clinical	v1.0.0	
+1069	Радиационна хигиена	Radiation hygiene	Радиационна хигиена	Radiation hygiene	Лекари	---	---	non-clinical	v1.0.0	
+1070	Радиобиология	Radiobiology	Радиобиология	Radiobiology	Лекари	---	---	non-clinical	v1.0.0	
+1071	Социална медицина и здравен мениджмънт	Social medicine and healthcare management	Социална медицина и здравен мениджмънт	Social medicine and healthcare management	Лекари	---	---	non-clinical	v1.0.0	
+1072	Токсикология	Toxicology	Токсикология	Toxicology	Лекари	---	---	non-clinical	v1.0.0	
+1073	Трудова медицина	Occupational medicine	Трудова медицина	Occupational medicine	Лекари	---	---	non-clinical	v1.0.0	
+1074	Фармакология	Pharmacology	Фармакология	Pharmacology	Лекари	---	---	non-clinical	v1.0.0	
+1075	Хигиена на детско-юношеската възраст	Child and adolescent hygiene	Хигиена на детско-юношеската възраст	Child and adolescent hygiene	Лекари	---	---	non-clinical	v1.0.0	
+1076	Хранене и диететика	Nutrition and dietetics	Хранене и диететика	Nutrition and dietetics	Лекари	70	Хранене и диететика	non-clinical	v1.0.0	
+1080	Дентална образна диагностика	Dental image diagnostics	Дентална образна диагностика	Dental image diagnostics	Лекари - преподаватели във факултети по дентална медицина	---	---	non-clinical	v1.0.0	
+1127	Анатомия, хистология и цитология	Anatomy, histology and cytology	Анатомия, хистология и цитология	Anatomy, histology and cytology	Лекари	---	---	non-clinical	v1.0.0	
+1128	Медицинска биология	Medical biology	Медицинска биология	Medical biology	Лекари	---	---	non-clinical	v1.0.0	
+1129	Медицинска педагогика	Medical pedagogy	Медицинска педагогика	Medical pedagogy	Лекари	---	---	non-clinical	v1.0.0	
+1130	Правно регулиране в здравеопазването	Legal regulation in healthcare	Правно регулиране в здравеопазването	Legal regulation in healthcare	Лекари	---	---	non-clinical	v1.0.0	
+1131	Физиология	Physiology	Физиология	Physiology	Лекари	---	---	non-clinical	v1.0.0	
+1132	Авиационна медицина	Aviation medicine	Авиационна медицина	Aviation medicine	Лекари	---	---	non-clinical	v1.0.0	
+1133	Военна токсикология	Military toxicology	Военна токсикология	Military toxicology	Лекари	---	---	non-clinical	v1.0.0	
+1134	Военномедицинско планиране	Military medical planning	Военномедицинско планиране	Military medical planning	Лекари	---	---	non-clinical	v1.0.0	
+1136	Превантивна военна медицина	Preventive military medicine	Превантивна военна медицина	Preventive military medicine	Лекари	---	---	non-clinical	v1.0.0	
+1137	Детска клинична алергология	Clinical Allergology and Pediatrics	Детска клинична алергология	Clinical Allergology and Pediatrics	Лекари	33	Клинична алергология и педиатрия	non-clinical	v1.3.11	
+2062	Медицинска биохимия	Biochemistry	Медицинска биохимия	Biochemistry	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2077	Дентална имплантология	Dental implantology	Дентална имплантология	Dental implantology	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2078	Дентална клинична алергология	Dental clinical allergology	Дентална клинична алергология	Dental clinical allergology	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2079	Детска дентална медицина	Paediatric dental medicine	Детска дентална медицина	Paediatric dental medicine	Лекари по дентална медицина	61	Детска дентална медицина	non-clinical	v1.0.0	
+2080	Дентална образна диагностика	Dental image diagnostics	Дентална образна диагностика	Dental image diagnostics	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2081	Обща дентална медицина	General dental medicine	Обща дентална медицина	General dental medicine	Лекари по дентална медицина	64	Общопрактикуващ лекар по дентална медицина	non-clinical	v1.0.0	
+2082	Оперативно зъболечение и ендодонтия	Surgical dental treatment and endodontics	Оперативно зъболечение и ендодонтия	Surgical dental treatment and endodontics	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2083	Орална хирургия	Oral surgery	Орална хирургия	Oral surgery	Лекари по дентална медицина	62	Орална хирургия	non-clinical	v1.0.0	
+2084	Ортодонтия	Orthodontics	Ортодонтия	Orthodontics	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2085	Пародонтология и заболявания на оралната лигавица	Parodontology and oral mucosa diseases	Пародонтология и заболявания на оралната лигавица	Parodontology and oral mucosa diseases	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2086	Протетична дентална медицина	Prosthetic dental medicine	Протетична дентална медицина	Prosthetic dental medicine	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2087	Социална медицина и обществено дентално здраве	Social medicine and public dental health	Социална медицина и обществено дентално здраве	Social medicine and public dental health	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2127	Анатомия, хистология и цитология	Anatomy, histology and cytology	Анатомия, хистология и цитология	Anatomy, histology and cytology	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2129	Медицинска педагогика	Medical pedagogy	Медицинска педагогика	Medical pedagogy	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2130	Правно регулиране в здравеопазването	Legal regulation in healthcare	Правно регулиране в здравеопазването	Legal regulation in healthcare	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2131	Физиология	Physiology	Физиология	Physiology	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2133	Военна токсикология	Military toxicology	Военна токсикология	Military toxicology	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2134	Военномедицинско планиране	Military medical planning	Военномедицинско планиране	Military medical planning	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+2136	Превантивна военна медицина	Preventive military medicine	Превантивна военна медицина	Preventive military medicine	Лекари по дентална медицина	---	---	non-clinical	v1.0.0	
+3088	Дентална, орална и лицево-челюстна хирургия	Dental, oral and maxillo-facial surgery	Дентална, орална и лицево-челюстна хирургия	Dental, oral and maxillo-facial surgery	Лекари по дентална медицина	68	Дентална, орална и лицево-челюстна хирургия	non-clinical	v1.0.0	
+4062	Медицинска биохимия	Biochemistry	Медицинска биохимия	Biochemistry	Фармацевти	---	---	non-clinical	v1.0.0	
+4089	Клинична фармация	Clinical pharmacy	Клинична фармация	Clinical pharmacy	Фармацевти	---	---	non-clinical	v1.0.0	
+4090	Клинична химия	Clinical chemistry	Клинична химия	Clinical chemistry	Фармацевти	---	---	non-clinical	v1.0.0	
+4091	Анализ на лекарствените продукти	Medicinal products analysis	Анализ на лекарствените продукти	Medicinal products analysis	Фармацевти	---	---	non-clinical	v1.0.0	
+4092	Болнична фармация	Hospital pharmacy	Болнична фармация	Hospital pharmacy	Фармацевти	---	---	non-clinical	v1.0.0	
+4093	Лечебни растения и фитофармацевтични продукти	Medicinal plants and phytopharmaceutical products	Лечебни растения и фитофармацевтични продукти	Medicinal plants and phytopharmaceutical products	Фармацевти	---	---	non-clinical	v1.0.0	
+4094	Организация и икономика на дистрибуторската и аптечната практика	Organization and economics of distributor and pharmacy practice 	Организация и икономика на дистрибуторската и аптечната практика	Organization and economics of distributor and pharmacy practice 	Фармацевти	---	---	non-clinical	v1.0.0	
+4095	Организация и икономика на фармацевтичното производство	Organization and economics of pharmaceutical production	Организация и икономика на фармацевтичното производство	Organization and economics of pharmaceutical production	Фармацевти	---	---	non-clinical	v1.0.0	
+4096	Технология на лекарствата с биофармация	Pharmaceutical technology with biopharmacy 	Технология на лекарствата с биофармация	Pharmaceutical technology with biopharmacy 	Фармацевти	---	---	non-clinical	v1.0.0	
+4097	Токсикология и токсикологичен анализ	Toxicology and toxicological analysis	Токсикология и токсикологичен анализ	Toxicology and toxicological analysis	Фармацевти	---	---	non-clinical	v1.0.0	
+4098	Фармакология и фармакотерапия	Pharmacology and pharmacotherapy	Фармакология и фармакотерапия	Pharmacology and pharmacotherapy	Фармацевти	---	---	non-clinical	v1.0.0	
+4129	Медицинска педагогика	Medical pedagogy	Медицинска педагогика	Medical pedagogy	Фармацевти	---	---	non-clinical	v1.0.0	
+4130	Правно регулиране в здравеопазването	Legal regulation in healthcare	Правно регулиране в здравеопазването	Legal regulation in healthcare	Фармацевти	---	---	non-clinical	v1.0.0	
+4133	Военна токсикология	Military toxicology	Военна токсикология	Military toxicology	Фармацевти	---	---	non-clinical	v1.0.0	
+4134	Военномедицинско планиране	Military medical planning	Военномедицинско планиране	Military medical planning	Фармацевти	---	---	non-clinical	v1.0.0	
+4135	Военномедицинско снабдяване	Military medical supply	Военномедицинско снабдяване	Military medical supply	Фармацевти	---	---	non-clinical	v1.0.0	
+4136	Превантивна военна медицина	Preventive military medicine	Превантивна военна медицина	Preventive military medicine	Фармацевти	---	---	non-clinical	v1.0.0	
+5069	Радиационна хигиена	Radiation hygiene	Радиационна хигиена	Radiation hygiene	Инспектори по обществено здраве	---	---	non-clinical	v1.0.0	
+5099	Анестезиология и интензивни грижи	Anaesthesiology and intensive care	Анестезиология и интензивни грижи	Anaesthesiology and intensive care	Медицински сестри и акушерки	---	---	non-clinical	v1.0.0	
+5100	Апаратно поддържане на извънтелесно кръвообращение	Device maintenance of extracorporeal blood circulation	Апаратно поддържане на извънтелесно кръвообращение	Device maintenance of extracorporeal blood circulation	Медицински сестри и фелдшери	---	---	non-clinical	v1.0.0	
+5101	Консултант по проблемите на майчинството и развитието на новороденото	Maternity problems and newborn development consultant	Консултант по проблемите на майчинството и развитието на новороденото	Maternity problems and newborn development consultant	Медицински сестри и акушерки	---	---	non-clinical	v1.0.0	
+5102	Операционна и превързочна техника	Surgical and bandaging technique	Операционна и превързочна техника	Surgical and bandaging technique	Медицински сестри и акушерки	---	---	non-clinical	v1.0.0	
+5103	Педиатрични здравни грижи	Paediatric health care	Педиатрични здравни грижи	Paediatric health care	Медицински сестри и фелдшери	---	---	non-clinical	v1.0.0	
+5104	Психиатрични здравни грижи	Psychiatric health care	Психиатрични здравни грижи	Psychiatric health care	Медицински сестри и фелдшери	---	---	non-clinical	v1.0.0	
+5105	Специфични грижи за пациенти с онкологични заболявания	Specific care for patients with oncological diseses	Специфични грижи за пациенти с онкологични заболявания	Specific care for patients with oncological diseses	Медицински сестри и фелдшери	---	---	non-clinical	v1.0.0	
+5106	Специфични грижи за трансплантирани пациенти	Specific care for transplanted patients	Специфични грижи за трансплантирани пациенти	Specific care for transplanted patients	Медицински сестри	---	---	non-clinical	v1.0.0	
+5107	Спешна медицинска помощ	Emergency medical care	Спешна медицинска помощ	Emergency medical care	Медицински сестри, фелдшери и акушерки	---	---	non-clinical	v1.0.0	
+5108	Болнична хигиена	Hospital hygiene	Болнична хигиена	Hospital hygiene	Превенция и контрол на инфекциите	---	---	non-clinical	v1.0.0	
+5109	Гериатрични здравни грижи	Geriatric health care	Гериатрични здравни грижи	Geriatric health care	Медицински сестри и фелдшери	---	---	non-clinical	v1.0.0	
+5110	Консултант по кърмене и здравословно и диетично хранене	Breastfeeding and healthy and dietetic nutrition consultant 	Консултант по кърмене и здравословно и диетично хранене	Breastfeeding and healthy and dietetic nutrition consultant 		---	---	non-clinical	v1.0.0	
+5111	Клинична социална работа	Clinical social work	Клинична социална работа	Clinical social work	Медицински сестри, фелдшери, акушерки и рехабилитатори	---	---	non-clinical	v1.0.0	
+5112	Обществено здравеопазване	Public health	Обществено здравеопазване	Public health		---	---	non-clinical	v1.0.0	
+5113	Първични здравни грижи	Primary health care	Първични здравни грижи	Primary health care	Медицински сестри, фелдшери и акушерки	---	---	non-clinical	v1.0.0	
+5129	Медицинска педагогика	Medical pedagogy	Медицинска педагогика	Medical pedagogy	"Лица с професионална квалификация по медицинска професия от професионално направление ""Здравни грижи"""	---	---	non-clinical	v1.0.0	
+5130	Правно регулиране в здравеопазването	Legal regulation in healthcare	Правно регулиране в здравеопазването	Legal regulation in healthcare	"Лица с професионална квалификация по медицинска професия от професионално направление ""Здравни грижи"""	---	---	non-clinical	v1.0.0	
+6062	Медицинска биохимия	Biochemistry	Медицинска биохимия	Biochemistry	Биохимици, биолози, молекулярни биолози, химици, генетици и биотехнолози	---	---	non-clinical	v1.0.0	
+6064	Икономика на здравеопазването	Healthcare economics	Икономика на здравеопазването	Healthcare economics	Лица с висше немедицинско образование	---	---	non-clinical	v1.0.0	
+6069	Радиационна хигиена	Radiation hygiene	Радиационна хигиена	Radiation hygiene	Лица с квалификация в областта на биологическите, химическите, физическите науки и биотехнологиите	---	---	non-clinical	v1.0.0	
+6070	Радиобиология	Radiobiology	Радиобиология	Radiobiology	Лица с квалификация в областта на биологическите, химическите, физическите науки, биотехнологиите и генното и клетъчното инженерство	---	---	non-clinical	v1.0.0	
+6072	Токсикология	Toxicology	Токсикология	Toxicology	Лица с квалификация в областта на биологическите и химическите науки, биотехнологиите, екологията, инженерната химия, химичните, металургичните и хранителните технологии	---	---	non-clinical	v1.0.0	
+6090	Клинична химия	Clinical chemistry	Клинична химия	Clinical chemistry	Лица с квалификация в областта на биологическите и химическите науки и биотехнологиите	---	---	non-clinical	v1.0.0	
+6091	Анализ на лекарствените продукти	Medicinal products analysis	Анализ на лекарствените продукти	Medicinal products analysis	Химици	---	---	non-clinical	v1.0.0	
+6095	Организация и икономика на фармацевтичното производство	Organization and economics of pharmaceutical production	Организация и икономика на фармацевтичното производство	Organization and economics of pharmaceutical production	Биолози, икономисти, химици и инженер-химици	---	---	non-clinical	v1.0.0	
+6114	Клинична психология	Clinical psychology	Клинична психология	Clinical psychology	Психолози	---	---	non-clinical	v1.0.0	
+6115	Лабораторна вирусология	Laboratory virology	Лабораторна вирусология	Laboratory virology	Лица с квалификация в областта на биологическите науки и биотехнологиите	---	---	non-clinical	v1.0.0	
+6116	Лабораторна имунология	Laboratory immunology	Лабораторна имунология	Laboratory immunology	Биолози, биохимици, молекулярни биолози, биотехнолози	---	---	non-clinical	v1.0.0	
+6117	Лабораторна микробиология	Laboratory microbiology	Лабораторна микробиология	Laboratory microbiology	Лица с квалификация в областта на биологическите науки и биотехнологиите	---	---	non-clinical	v1.0.0	
+6118	Медицинска радиологична физика	Medical radiological physics	Медицинска радиологична физика	Medical radiological physics	Лица с квалификация в областта на физическите и инженерните науки	---	---	non-clinical	v1.0.0	
+6119	Биофизика	Biophysics	Биофизика	Biophysics	Биолози и физици	---	---	non-clinical	v1.0.0	
+6120	Лечебни растения и билково дело	Medicinal plants and herbalism	Лечебни растения и билково дело	Medicinal plants and herbalism	Лица с квалификация в областта на биологическите науки и биотехнологиите	---	---	non-clinical	v1.0.0	
+6121	Медицинска зоология	Medical zoology	Медицинска зоология	Medical zoology	Биолози	---	---	non-clinical	v1.0.0	
+6122	Медицинска информатика и здравен мениджмънт	Medical informatics  and healthcare management  	Медицинска информатика и здравен мениджмънт	Medical informatics  and healthcare management  		---	---	non-clinical	v1.0.0	
+6123	Медицинска санитарна физика	Medical sanitary physics	Медицинска санитарна физика	Medical sanitary physics	Инженери и физици	---	---	non-clinical	v1.0.0	
+6124	Медицинска санитарна химия	Medical sanitary chemistry	Медицинска санитарна химия	Medical sanitary chemistry	Лица с квалификация в областта на химическите науки, екологията, химични и металургични технологии, биотехнологии и хранителни технологии	---	---	non-clinical	v1.0.0	
+6125	Санитарно инженерство	Sanitary engineering	Санитарно инженерство	Sanitary engineering	Инженери и архитекти	---	---	non-clinical	v1.0.0	
+6126	Теоретични основи на медицинската химия	Theoretical basics of medical chemistry	Теоретични основи на медицинската химия	Theoretical basics of medical chemistry	Химици	---	---	non-clinical	v1.0.0	
+6127	Анатомия, хистология и цитология	Anatomy, histology and cytology	Анатомия, хистология и цитология	Anatomy, histology and cytology	Биолози и молекулярни биолози	---	---	non-clinical	v1.0.0	
+6128	Медицинска биология	Medical biology	Медицинска биология	Medical biology	Биолози и молекулярни биолози	---	---	non-clinical	v1.0.0	
+6129	Медицинска педагогика	Medical pedagogy	Медицинска педагогика	Medical pedagogy	Педагози и психолози	---	---	non-clinical	v1.0.0	
+6130	Правно регулиране в здравеопазването	Legal regulation in healthcare	Правно регулиране в здравеопазването	Legal regulation in healthcare	Лица с висше немедицинско образование	---	---	non-clinical	v1.0.0	
+6131	Физиология	Physiology	Физиология	Physiology	Биолози и молекулярни биолози	---	---	non-clinical	v1.0.0	
+0000	Няма специалност	No specialty	Няма специалност	No specialty		00	Общопрактикуващ лекар	non-clinical	v1.0.0	
+* За лекари, завършили преди 2007 година, е възможно да работят като Общопрактикуващ лекар без да имат специалност 1043.										
+										
+										
